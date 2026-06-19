@@ -185,16 +185,16 @@ function createWords(){
 
 const words=[
 
-"Kamu manis banget 🤍",
-"Favoritku ya kamu ✨",
-"Kamu lucu 😆",
-"Planet ini kalah cantik 🪐",
-"Aku betah disini 🌙",
-"Semoga harimu seru 🌈",
-"Kamu keren ⭐",
-"Senyummu mahal 😎",
+"klean orang² setres makasehh",
+"diliat liat lu, pahit juga",
+"hahay,anjay,slebew",
+"planetnya takut njir ama 2 se joli ini👽",
+"jadwalin main kek✒️",
+"elah gabut bat, sumpah 🗿",
+"thanks yak, nyempetin buka ginian",
+"Senyummu mahal quenn🧏🏻‍♂️",
 "Jangan lupa bahagia 🌸",
-"Gemes sendiri lihat kamu 😭"
+"kadang gendeng sendiri nanggepin klean😭"
 
 ];
 
