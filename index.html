@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Planet Kenangan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<audio id="bgm" loop>
+    <source src="20.mp3" type="audio/mpeg">
+</audio>
+
+<div id="rocket">
+    🚀
+</div>
+
+<!-- SCENE 1 -->
+
+<section id="scene1" class="scene active">
+
+<div class="cloud c1"></div>
+<div class="cloud c2"></div>
+<div class="cloud c3"></div>
+
+<h1>Mau Ngapain Hari Ini?</h1>
+
+<div class="buttons">
+
+<button id="stayBtn">
+😶 Diem Aja Disini
+</button>
+
+<button id="travelBtn">
+🚀 Jalan Jalan
+</button>
+
+</div>
+
+</section>
+
+<!-- SCENE 2 -->
+
+<section id="scene2" class="scene">
+
+<div class="scroll" id="scroll">
+
+<div id="scrollText"></div>
+
+</div>
+
+<button id="backBtn">
+⬅ Kembali
+</button>
+
+</section>
+
+<!-- SCENE 3 -->
+
+<section id="scene3" class="scene">
+
+<div id="stars"></div>
+
+<div class="planet"></div>
+
+<div id="photoContainer"></div>
+
+<div id="wordContainer"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>

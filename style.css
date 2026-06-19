@@ -1,0 +1,302 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Cormorant Garamond',serif;
+}
+
+body{
+overflow:hidden;
+background:black;
+}
+
+.scene{
+position:fixed;
+inset:0;
+display:none;
+}
+
+.scene.active{
+display:flex;
+}
+
+/* SCENE 1 */
+
+#scene1{
+background:
+linear-gradient(
+180deg,
+#6fc6ff,
+#effaff
+);
+
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+#scene1 h1{
+font-size:60px;
+color:white;
+text-shadow:0 0 15px rgba(0,0,0,.2);
+margin-bottom:30px;
+}
+
+.buttons{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+button{
+padding:15px 28px;
+font-size:22px;
+border:none;
+border-radius:999px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:
+translateY(-4px)
+scale(1.05);
+}
+
+.cloud{
+position:absolute;
+background:white;
+border-radius:999px;
+opacity:.8;
+}
+
+.c1{
+width:180px;
+height:60px;
+top:15%;
+left:-200px;
+animation:cloud 20s linear infinite;
+}
+
+.c2{
+width:260px;
+height:80px;
+top:40%;
+left:-260px;
+animation:cloud 28s linear infinite;
+}
+
+.c3{
+width:150px;
+height:50px;
+top:70%;
+left:-200px;
+animation:cloud 18s linear infinite;
+}
+
+@keyframes cloud{
+to{
+transform:translateX(160vw);
+}
+}
+
+/* SCENE 2 */
+
+#scene2{
+background:#f5ead0;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+.scroll{
+width:min(90%,700px);
+height:0;
+overflow:hidden;
+
+background:#f2d8a7;
+
+border:
+6px solid #c69c6d;
+
+border-radius:16px;
+
+transition:1.2s;
+
+padding:0 30px;
+}
+
+.scroll.open{
+height:320px;
+padding:30px;
+}
+
+#scrollText{
+font-size:34px;
+line-height:1.6;
+text-align:center;
+color:#5c3d2e;
+}
+
+#backBtn{
+margin-top:20px;
+}
+
+/* SCENE 3 */
+
+#scene3{
+background:
+radial-gradient(
+circle,
+#14224f,
+#050816 70%
+);
+
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.planet{
+width:260px;
+height:260px;
+
+border-radius:50%;
+
+background:
+radial-gradient(
+circle at 30% 30%,
+#84d0ff,
+#2980ff,
+#07184d
+);
+
+box-shadow:
+0 0 50px #5fb2ff,
+0 0 120px #2980ff;
+
+animation:
+planetFloat 5s ease-in-out infinite;
+
+position:absolute;
+}
+
+@keyframes planetFloat{
+50%{
+transform:translateY(-15px);
+}
+}
+
+/* ROKET */
+
+#rocket{
+position:fixed;
+left:50%;
+bottom:-200px;
+transform:translateX(-50%);
+font-size:90px;
+display:none;
+z-index:9999;
+}
+
+.launch{
+animation:launch 3.5s forwards;
+}
+
+@keyframes launch{
+from{
+bottom:-200px;
+}
+to{
+bottom:120%;
+}
+}
+
+/* BINTANG */
+
+.star{
+position:absolute;
+width:2px;
+height:2px;
+background:white;
+border-radius:50%;
+animation:twinkle 2s infinite;
+}
+
+@keyframes twinkle{
+50%{
+opacity:.2;
+}
+}
+
+/* FOTO */
+
+.orbit{
+position:absolute;
+left:50%;
+top:50%;
+transform-origin:center;
+}
+
+.photo{
+position:absolute;
+
+width:100px;
+height:178px;
+
+object-fit:cover;
+
+padding:4px;
+
+background:
+linear-gradient(
+45deg,
+#ffe082,
+white,
+#ffe082
+);
+
+border-radius:20px;
+
+box-shadow:
+0 0 20px rgba(255,255,255,.8);
+}
+
+/* KATA */
+
+.word{
+position:absolute;
+color:white;
+font-size:24px;
+text-shadow:
+0 0 15px rgba(255,255,255,.7);
+}
+
+/* ORBIT */
+
+@keyframes spinA{
+from{
+transform:
+translate(-50%,-50%)
+rotate(0deg);
+}
+to{
+transform:
+translate(-50%,-50%)
+rotate(360deg);
+}
+}
+
+@keyframes spinB{
+from{
+transform:
+translate(-50%,-50%)
+rotate(360deg);
+}
+to{
+transform:
+translate(-50%,-50%)
+rotate(0deg);
+}
+}
